@@ -50,16 +50,14 @@ def run_multica(args: list[str]) -> str:
 def fetch_latest_agent1_comment(issue_id: str) -> str:
     """
     이슈에서 Agent#1이 가장 최근에 게시한 선별 목록 댓글 본문을 반환한다.
-    '선별 완료' 또는 '선별된 논문' 키워드로 식별.
+    '선별 목록' 또는 '자료 선별' 키워드로 식별.
     """
     output = run_multica(["issue", "comment", "list", issue_id, "--recent", "20", "--output", "json"])
     threads = json.loads(output)
 
-    # 가장 최근 Agent#1 선별 댓글을 찾는다
     for thread in threads:
-        root = thread if isinstance(thread, dict) else thread
-        content = root.get("content", "")
-        if "선별" in content and ("관련성 점수" in content or "relevance" in content.lower()):
+        content = thread.get("content", "")
+        if ("선별 목록" in content or "자료 선별" in content) and "관련성 점수" in content:
             return content
 
     raise ValueError("Agent#1 선별 목록 댓글을 찾을 수 없습니다.")
@@ -68,46 +66,47 @@ def fetch_latest_agent1_comment(issue_id: str) -> str:
 def parse_papers(comment_text: str) -> list[Paper]:
     """
     Agent#1 댓글 본문에서 논문 목록을 파싱한다.
+    실제 형식: ### N. [제목] / - **출처:** / - **저자:** / - **관련성 점수:** **0.85** / - **핵심 내용:**
     관련성 점수가 RELEVANCE_THRESHOLD 이상인 논문만 반환.
     """
     papers: list[Paper] = []
 
-    # 각 논문 블록 분리 (## 논문 N 패턴)
-    blocks = re.split(r"(?=##\s*논문\s*\d+)", comment_text)
+    # 각 논문 블록 분리: "### N." 패턴
+    blocks = re.split(r"(?=###\s+\d+\.)", comment_text)
 
     for block in blocks:
-        if not block.strip() or "논문" not in block:
+        if not block.strip():
             continue
 
-        number_match = re.search(r"논문\s*(\d+)", block)
-        if not number_match:
+        header_match = re.match(r"###\s+(\d+)\.\s+(.+)", block)
+        if not header_match:
             continue
-        number = int(number_match.group(1))
+
+        number = int(header_match.group(1))
+        title = header_match.group(2).strip()
 
         def extract(pattern: str, default: str = "") -> str:
-            m = re.search(pattern, block, re.IGNORECASE)
+            m = re.search(pattern, block, re.IGNORECASE | re.DOTALL)
             return m.group(1).strip() if m else default
 
-        title = extract(r"\*\*제목[:\s]*\*\*[:\s]*(.+)")
-        if not title:
-            title = extract(r"제목[:\s]*(.+)")
-
-        source = extract(r"\*\*출처[:\s]*\*\*[:\s]*(.+)")
+        source = extract(r"\*\*출처:\*\*\s*(.+?)(?:\n|$)")
         if not source:
-            source = extract(r"출처[:\s]*(.+)")
+            source = extract(r"출처[:\s]+(.+?)(?:\n|$)")
 
-        authors = extract(r"\*\*저자[:\s]*\*\*[:\s]*(.+)")
+        authors = extract(r"\*\*저자:\*\*\s*(.+?)(?:\n|$)")
         if not authors:
-            authors = extract(r"저자[:\s]*(.+)")
+            authors = extract(r"저자[:\s]+(.+?)(?:\n|$)")
 
-        score_str = extract(r"관련성\s*점수[:\s]*([0-9.]+)")
+        # 점수는 **0.85** 또는 0.85 형태 모두 처리 (:** ** 구분자 포함)
+        score_str = extract(r"관련성\s*점수[^0-9]*([0-9]+\.[0-9]+)")
         try:
             score = float(score_str)
         except ValueError:
             score = 0.0
 
-        abstract = extract(r"초록[:\s]*(.+?)(?=\n\n|\Z)", "")
-        why = extract(r"선별\s*이유[:\s]*(.+?)(?=\n\n|\Z)", "")
+        abstract = extract(r"\*\*핵심\s*내용:\*\*\s*(.+?)(?=\n-\s|\n###|\Z)")
+        if not abstract:
+            abstract = extract(r"핵심\s*내용[:\s]+(.+?)(?=\n-\s|\n###|\Z)")
 
         if score >= RELEVANCE_THRESHOLD:
             papers.append(Paper(
@@ -117,7 +116,7 @@ def parse_papers(comment_text: str) -> list[Paper]:
                 authors=authors,
                 relevance_score=score,
                 abstract=abstract,
-                why_selected=why,
+                why_selected="",
             ))
 
     return papers
