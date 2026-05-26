@@ -40,6 +40,8 @@ def _fetch_url(url: str, timeout: int = 20) -> bytes:
                 return resp.read()
         except urllib.error.HTTPError as e:
             if e.code == 429:
+                if attempt == 3:
+                    raise
                 wait = 10 * (2 ** attempt)
                 print(f"  rate limit (429), {wait}s 대기 후 재시도...")
                 time.sleep(wait)
