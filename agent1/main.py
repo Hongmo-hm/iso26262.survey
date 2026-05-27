@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).parent.parent))
 from agent1.db import init_db, is_duplicate, save_paper, mark_passed_to_agent2, get_today_stats
 from agent1.searcher import collect_all_papers
 from agent1.scorer import calculate_relevance
+from scripts.publish_report import publish
 
 ISSUE_ID = "b9af0c1a-89a2-43cc-9fff-23a24e10e4c5"
 RELEVANCE_THRESHOLD = 0.7
@@ -67,6 +68,7 @@ def run(dry_run: bool = False) -> None:
     if not dry_run:
         _post_comment(summary)
         print("[완료] 이슈 코멘트 게시됨")
+        publish(summary, "agent1")
 
 
 def _build_summary(new_count: int, dup_count: int, stats: dict, high_relevance: list[dict]) -> str:

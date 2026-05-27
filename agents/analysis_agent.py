@@ -11,9 +11,13 @@ import re
 import subprocess
 import sys
 from dataclasses import dataclass
+from pathlib import Path
 from typing import Optional
 
 import anthropic
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+from scripts.publish_report import publish
 
 MODEL = "claude-opus-4-7"
 RELEVANCE_THRESHOLD = 0.75
@@ -330,6 +334,7 @@ def main(issue_id: str = TARGET_ISSUE_ID) -> None:
 
     final_report = build_report(papers, analyses)
     post_report(issue_id, final_report)
+    publish(final_report, "agent2")
     print("완료.")
 
 
