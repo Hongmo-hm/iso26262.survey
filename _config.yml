@@ -1,0 +1,4 @@
+theme: minima
+title: "ISO26262 자율주행 자료수집 대시보드"
+description: "E2E 자율주행 Level3 (멀티뷰 카메라) — 논문 자동 수집 및 분석 보고서"
+lang: ko
