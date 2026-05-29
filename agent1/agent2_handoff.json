@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arxiv:2604.17391",
+    "source": "arxiv",
+    "title": "RISC-V Functional Safety for Autonomous Automotive Systems: An Analytical Framework and Research Roadmap for ML-Assisted Certification",
+    "abstract": "RISC-V emerging platform for automotive-grade embedded computing, ISO 26262 ASIL-D certifications demonstrating readiness for safety-critical deployment in autonomous driving systems. Functional safety in automotive systems certification problem. Certification economics framework, ML-assisted certification framework, RISC-V Safety Maturity Model RSMM for evaluating platform certifiability, ASIL-D autonomous emergency braking AEB ECU case study. ISO 26262, ISO 21448 SOTIF, ISO/SAE 21434 compliance.",
+    "authors": [
+      "Anonymous"
+    ],
+    "url": "https://arxiv.org/abs/2604.17391",
+    "published_date": "2026-04-19",
+    "relevance_score": 0.7
+  },
+  {
+    "id": "arxiv:2602.22801",
+    "source": "arxiv",
+    "title": "Unleashing the Potential of Diffusion Models for End-to-End Autonomous Driving",
+    "abstract": "Hyper Diffusion Planner HDP for end-to-end autonomous driving, deployed on real-vehicle platform evaluated across 6 urban driving scenarios and 200 km real-world testing. End-to-end driving with diffusion-based trajectory planning from multi-camera sensor inputs. Self-driving vehicle system deep learning motion planning trajectory planning perception. E2E driving autonomous vehicle.",
+    "authors": [
+      "Anonymous"
+    ],
+    "url": "https://arxiv.org/abs/2602.22801",
+    "published_date": "2026-02-25",
+    "relevance_score": 0.82
+  },
+  {
+    "id": "arxiv:2605.16737",
+    "source": "arxiv",
+    "title": "DriveSafer: End-to-End Autonomous Driving with Safety Guidance",
+    "abstract": "DriveSafer failure-centric safety enforcement framework for E2E planning reduces catastrophic failures using synergistic training and inference-time safety enforcement. End-to-end autonomous driving safety. Self-driving vehicle safety-critical system. Physics-informed safety-aware losses lightweight integrated forecasting planning components. NAVSIM benchmark evaluation. E2E driving safety guidance.",
+    "authors": [
+      "Anonymous"
+    ],
+    "url": "https://arxiv.org/abs/2605.16737",
+    "published_date": "2026-05-16",
+    "relevance_score": 0.8
+  },
+  {
+    "id": "arxiv:2505.15005",
+    "source": "arxiv",
+    "title": "UniSTPA: A Safety Analysis Framework for End-to-End Autonomous Driving",
+    "abstract": "Unified safety analysis framework UniSTPA applied to Level 3 highway Navigate on Autopilot NOA function to identify potential hazards, design safety monitoring and response mechanisms, provide guidance for safe development of end-to-end autonomous driving systems. Extends STPA scope to entire lifecycle including information gathering data preparation closed loop training verification deployment. Uncovers multi-stage hazards including scene design defects sensor fusion biases internal model flaws. Safety monitoring safety response mechanism for autonomous vehicle. Functional safety analysis for E2E autonomous driving system. End-to-end autonomous driving Level 3.",
+    "authors": [
+      "Anonymous"
+    ],
+    "url": "https://arxiv.org/abs/2505.15005",
+    "published_date": "2025-05-21",
+    "relevance_score": 0.84
+  }
+]
