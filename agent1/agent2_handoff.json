@@ -1,0 +1,82 @@
+[
+  {
+    "id": "arxiv:2511.22865",
+    "source": "arxiv",
+    "title": "SUPER-AD: Semantic Uncertainty-aware Planning for End-to-End Robust Autonomous Driving",
+    "abstract": "End-to-end autonomous driving E2E framework camera-only for self-driving vehicle. Semantic uncertainty-aware drivability map captures both semantic structure and geometric layout in BEV bird eye view space. Lane-following regularization for safety-critical scenarios trajectory planning. Surround-view camera perception NAVSIM benchmark evaluation. Autonomous vehicle end-to-end driving safety evaluation. E2E autonomous driving perception planning.",
+    "authors": [
+      "Wonjeong Ryu",
+      "Seungjun Yu",
+      "Seokha Moon",
+      "Hojun Choi",
+      "Jinkyu Kim",
+      "Hyunjung Shim"
+    ],
+    "url": "https://arxiv.org/abs/2511.22865",
+    "published_date": "2025-11-28",
+    "relevance_score": 0.78
+  },
+  {
+    "id": "arxiv:2511.22264",
+    "source": "arxiv",
+    "title": "DriveVGGT: Calibration-Constrained Visual Geometry Transformers for Multi-Camera Autonomous Driving",
+    "abstract": "DriveVGGT adapts Visual Geometry Grounded Transformer for multi-camera autonomous driving perception. Multi-view camera 360-degree surround-view camera rig with sparse spatial overlap. Temporal Video Attention Multi-camera Consistency Attention for depth and pose estimation. Autonomous driving BEV bird eye view representation. Self-driving vehicle perception multi-camera surround-view. Camera-only autonomous driving perception autonomous vehicle.",
+    "authors": [
+      "Xiaosong Jia",
+      "Yanhao Liu",
+      "Yu Hong",
+      "Renqiu Xia",
+      "Junchi Yan"
+    ],
+    "url": "https://arxiv.org/abs/2511.22264",
+    "published_date": "2025-11-27",
+    "relevance_score": 0.76
+  },
+  {
+    "id": "arxiv:2512.10947",
+    "source": "arxiv",
+    "title": "Flex: Towards Efficient and Effective Multi-Camera Encoding for End-to-End Driving",
+    "abstract": "Flex efficient scene encoder for multi-camera end-to-end autonomous driving. Learnable scene tokens encode multi-view camera information across cameras and timesteps. End-to-end driving autonomous driving multi-camera surround-view camera-only. Self-driving vehicle trajectory planning perception planning end-to-end autonomous. BEV bird eye view occupancy representation autonomous vehicle.",
+    "authors": [
+      "Jiawei Yang",
+      "Ziyu Chen",
+      "Yurong You",
+      "Yan Wang",
+      "Boris Ivanovic",
+      "Marco Pavone"
+    ],
+    "url": "https://arxiv.org/abs/2512.10947",
+    "published_date": "2025-12-11",
+    "relevance_score": 0.76
+  },
+  {
+    "id": "arxiv:2605.19771",
+    "source": "arxiv",
+    "title": "Beyond Imitation: Learning Safe End-to-End Autonomous Driving from Hard Negatives",
+    "abstract": "BeyondDrive framework learns safe end-to-end autonomous driving from hard negative trajectories. Imitation learning objective mismatch trajectories safety-critical failure modes. Flow matching generator safety-critical trajectories near expert demonstrations diversity-aware sampling. Repulsive Distance Loss attracts predictions toward safe examples. E2E autonomous driving self-driving vehicle safety-critical trajectory planning. Autonomous vehicle end-to-end driving safety evaluation.",
+    "authors": [
+      "Junli Wang",
+      "Zhihua Hua",
+      "Xueyi Liu",
+      "Zebin Xing",
+      "Long Chen",
+      "Qichao Zhang"
+    ],
+    "url": "https://arxiv.org/abs/2605.19771",
+    "published_date": "2026-05-19",
+    "relevance_score": 0.84
+  },
+  {
+    "id": "arxiv:2605.29138",
+    "source": "arxiv",
+    "title": "Multi-Resolution End-to-End Deep Neural Network for Optimizing Latency-Accuracy Tradeoff in Autonomous Driving",
+    "abstract": "Multi-resolution end-to-end deep neural network for autonomous driving optimizing latency-accuracy tradeoff. CNN-based perception planning for self-driving vehicle real-time safety-critical requirements. CARLA simulation lane invasions red-light infractions collisions safety evaluation. End-to-end autonomous driving multi-camera perception trajectory planning. Autonomous vehicle E2E driving sensor fusion safety.",
+    "authors": [
+      "Qitao Weng",
+      "Heechul Yun"
+    ],
+    "url": "https://arxiv.org/abs/2605.29138",
+    "published_date": "2026-05-27",
+    "relevance_score": 0.78
+  }
+]
