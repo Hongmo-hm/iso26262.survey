@@ -1,0 +1,87 @@
+[
+  {
+    "id": "arxiv:2606.07437",
+    "source": "arXiv",
+    "title": "Re-imagining ISO 26262 in the Age of Autonomous Vehicles: Enhancing Controllability through Transferability and Predictability",
+    "abstract": "ISO 26262 defines functional safety for road vehicles through risk assessments based on Severity, Exposure, and Controllability, grounded in a human-driven vehicle paradigm. In the context of autonomous vehicles (AVs), the absence of a human driver necessitates revisiting these principles. This paper decomposes the Controllability parameter into two auditable evidence dimensions by introducing Transferability (AV systems ability to hand off control to dedicated fallback safety mechanisms) and Predictability (how easily external agents can anticipate AV behavior). A mathematical framework and designed-vs-achievable gap concept is introduced for ASIL certification evidence.",
+    "authors": ["Torc Robotics", "Reynolds & Moore", "Virginia Tech", "Critical Systems Analysis"],
+    "url": "https://arxiv.org/abs/2606.07437",
+    "published_date": "2026-06-05",
+    "relevance_score": 0.95,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2602.05573",
+    "source": "arXiv",
+    "title": "Visual Implicit Geometry Transformer for Autonomous Driving (ViGT)",
+    "abstract": "ViGT estimates continuous 3D occupancy fields from surround-view camera rigs using a scalable transformer model. The calibration-free architecture enables a single model to adapt to different sensor setups. Self-supervised training leverages synchronized image-LiDAR pairs, trained on a mixture of five large-scale autonomous driving datasets (NuScenes, Waymo, NuPlan, ONCE, and Argoverse). Achieves state-of-the-art on pointmap estimation and comparable performance with supervised methods on Occ3D-nuScenes.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2602.05573",
+    "published_date": "2026-02",
+    "relevance_score": 0.88,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2511.22264",
+    "source": "arXiv",
+    "title": "DriveVGGT: Calibration-Constrained Visual Geometry Transformers for Multi-Camera Autonomous Driving",
+    "abstract": "Addresses applying VGGT to autonomous driving by handling three domain-specific priors: Sparse Spatial Overlap, Calibrated Geometric Constraints, and Rigid Extrinsic Constancy. Proposes scale-aware reconstruction framework with Temporal Video Attention (TVA) and Multi-camera Consistency Attention (MCA) modules. Utilizes calibration information directly for absolute scale scene reconstruction in 360-degree coverage scenarios.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2511.22264",
+    "published_date": "2025-11",
+    "relevance_score": 0.82,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2606.06996",
+    "source": "arXiv",
+    "title": "Mission-Level Runtime Assurance Framework for Autonomous Driving",
+    "abstract": "Studies runtime assurance for autonomous driving under faulty high-level autonomy commands. Existing platform-level approaches fail to detect mission-level inadmissibility (skipping checkpoints, entering restricted regions, exhausting mission budget). Proposes mission-level runtime admissibility framework jointly evaluating platform safety and future mission feasibility. Introduces successor-safe runtime monitor. Improves mission success from 0.44 to 0.73 under randomized mission-fault conditions.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2606.06996",
+    "published_date": "2026-06-05",
+    "relevance_score": 0.80,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2605.14396",
+    "source": "arXiv",
+    "title": "Systematic Discovery of Semantic Attacks in Online Map Construction through Conditional Diffusion (MIRAGE)",
+    "abstract": "Presents MIRAGE, a framework for systematic discovery of semantic attacks that bypass adversarial defenses and degrade online HD map construction predictions. Exploits latent manifold of real-world data learned by diffusion models to find semantically mutated scenes (shadows, wet roads) with same road topology that mislead mapping predictions. Autonomous vehicles depend on online HD map construction for safety-critical road elements governing motion planning.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2605.14396",
+    "published_date": "2026-05",
+    "relevance_score": 0.75,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2606.07464",
+    "source": "arXiv",
+    "title": "Planning-aligned Token Compression for Long-Context Autonomous Driving (COMPACT-VA)",
+    "abstract": "Proposes COMPACT-VA, a planning-aligned working memory framework built on conditional VQ-VAE for monolithic vision-action autonomous driving models. Compresses extended context into bounded representations conditioned on historical trajectory and a learned planning intent distilled from future trajectories during training. Addresses real-time computational budget overflow when encoding extended temporal context.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2606.07464",
+    "published_date": "2026-06-05",
+    "relevance_score": 0.72,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1
+  },
+  {
+    "id": "arxiv:2506.21693",
+    "source": "arXiv",
+    "title": "The DevSafeOps Dilemma: A Systematic Literature Review on Rapidity in Safe Autonomous Driving Development and Operation",
+    "abstract": "Systematic literature review identifying challenges and solutions from applying DevOps to safety-related AI-enabled autonomous driving functions. Addresses ISO 21448 (SOTIF) and ISO 26262 compliance challenges with continuous development, deployment, and monitoring. Results indicate several open topics for enabling safe DevOps in safe autonomous driving development.",
+    "authors": [],
+    "url": "https://arxiv.org/abs/2506.21693",
+    "published_date": "2025-06",
+    "relevance_score": 0.72,
+    "collected_at": "2026-06-11T00:09:38Z",
+    "passed_to_agent2": 1,
+    "note": "Published June 2025, outside 6-month priority window but still relevant"
+  }
+]
