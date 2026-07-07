@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv:2606.07437",
+    "title": "Re-imagining ISO 26262 in the Age of Autonomous Vehicles: Enhancing Controllability through Transferability and Predictability",
+    "abstract": "ISO 26262 defines functional safety for road vehicles based on Severity, Exposure, and Controllability. The absence of a human driver in autonomous vehicles necessitates revisiting these principles. We introduce Transferability and Predictability to decompose the Controllability assessment for autonomous vehicles. Transferability captures AV systems ability to hand off control to dedicated fallback safety mechanisms, while Predictability captures how easily external agents can anticipate AV behavior. Mathematical frameworks to quantify these dimensions for autonomous driving systems with safety-critical requirements and ASIL compliance.",
+    "authors": ["Chaitanya Shinde", "Hadi Hajieghrary", "Paul Schmitt", "Adam Shoemaker", "Bodo Seifert"],
+    "url": "https://arxiv.org/abs/2606.07437",
+    "published_date": "2026-06-05",
+    "source": "arxiv",
+    "relevance_score": 0.8
+  },
+  {
+    "id": "arxiv:2604.17391",
+    "title": "RISC-V Functional Safety for Autonomous Automotive Systems: An Analytical Framework and Research Roadmap for ML-Assisted Certification",
+    "abstract": "We examine how RISC-V processors can support safety-critical automotive applications in autonomous driving. Functional safety in automotive systems is fundamentally a certification problem. We analyze compliance with ISO 26262, ISO 21448 SOTIF, and automotive safety standards for autonomous driving. ASIL-D requirements, lockstep operation for safety-critical systems.",
+    "authors": ["Nick Andreasyan", "Mikhail Struve", "Alexey Popov"],
+    "url": "https://arxiv.org/abs/2604.17391",
+    "published_date": "2026-04-19",
+    "source": "arxiv",
+    "relevance_score": 0.74
+  },
+  {
+    "id": "arxiv:2507.17596",
+    "title": "PRIX: Learning to Plan from Raw Pixels for End-to-End Autonomous Driving",
+    "abstract": "We present an efficient end-to-end autonomous driving system that operates exclusively with camera input, eliminating the need for expensive LiDAR sensors and computationally demanding Bird Eye View representations. Our system features a visual feature extractor coupled with a generative planning head to predict safe trajectories from raw pixel inputs. The Context-aware Recalibration Transformer strengthens multi-level visual features for improved planning decisions in autonomous driving scenarios with camera-only input and perception to planning integration.",
+    "authors": ["Maciej K. Wozniak", "Lianhang Liu", "Yixi Cai", "Patric Jensfelt"],
+    "url": "https://arxiv.org/abs/2507.17596",
+    "published_date": "2026-04-12",
+    "source": "arxiv",
+    "relevance_score": 0.72
+  },
+  {
+    "id": "arxiv:2605.16737",
+    "title": "DriveSafer: End-to-End Autonomous Driving with Safety Guidance",
+    "abstract": "We address safety issues in generative end-to-end autonomous driving models. While these systems have improved on various benchmarks, they still experience catastrophic failures in safety-critical situations, often stemming from violations of physical constraints. We propose DriveSafer, a framework that steers generative planners towards safe behaviors leveraging both training-time safety constraints and inference-time safety guidance for autonomous driving systems.",
+    "authors": ["Shounak Sural", "Raj Rajkumar"],
+    "url": "https://arxiv.org/abs/2605.16737",
+    "published_date": "2026-05-16",
+    "source": "arxiv",
+    "relevance_score": 0.7
+  }
+]
